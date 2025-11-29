@@ -1,0 +1,60 @@
+
+.formulario-filtros {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.formulario-filtros select,
+.formulario-filtros input[type="date"],
+.formulario-filtros input[type="text"],
+.formulario-filtros button {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.formulario-filtros input[type="date"],
+.formulario-filtros input[type="text"] {
+    background-color: #e0e0e0;
+}
+
+.formulario-filtros button {
+    background-color: #00e676;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.formulario-filtros button:hover {
+    background-color: #00c853;
+}
+
+.formulario-filtros a {
+    color: #b39ddb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.formulario-filtros a:hover {
+    text-decoration: underline;
+}
+.btn-exportar {
+    background-color: #00e676;
+    color: #111;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-exportar:hover {
+    background-color: #00c36e;
+}

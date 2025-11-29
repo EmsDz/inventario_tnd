@@ -1,0 +1,86 @@
+.section-title {
+    color: #00e676;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+.btn-agregar {
+    background-color: #00e676;
+    color: #111;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+.btn-agregar:hover {
+    background-color: #00c965;
+}
+
+.tabla-container {
+    overflow-x: auto;
+}
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.tabla-productos thead {
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+.tabla-productos th,
+.tabla-productos td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+    color: #ddd;
+}
+
+.tabla-productos tr:hover {
+    background-color: #2a2a2a;
+}
+
+.btn-editar,
+.btn-eliminar {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-right: 4px;
+}
+
+.btn-editar {
+    background-color: #2196f3;
+    color: white;
+}
+.btn-eliminar {
+    background-color: #f44336;
+    color: white;
+}
+.btn-exportar {
+    background-color: #00e676;
+    color: #111;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-exportar:hover {
+    background-color: #00c36e;
+}

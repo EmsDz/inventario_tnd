@@ -1,0 +1,70 @@
+body {
+    background-color: #111;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #00e676;
+}
+
+.formulario-producto {
+    background: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.formulario-producto input,
+.formulario-producto select,
+.formulario-producto button {
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+}
+
+.formulario-producto button {
+    background: #00e676;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-producto h3 {
+    color: white;
+}
+
+.tabla-productos {
+    width: 100%;
+    background: #2a2a2a;
+    border-collapse: collapse;
+    color: white;
+}
+
+.tabla-productos th, .tabla-productos td {
+    padding: 12px;
+    border: 1px solid #444;
+}
+
+.tabla-productos th {
+    background: #333;
+}
+
+.acciones a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.acciones a.editar { color: #4fc3f7; }
+.acciones a.eliminar { color: #f44336; }
+
+.editar-form {
+    background: #111;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
